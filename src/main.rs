@@ -1,27 +1,7 @@
-use std::io;
+pub mod io_utils;
 
-struct ReplReader {}
-
-enum ReplOpts {
-    Exit,
-    None,
-}
-
-impl ReplReader {
-    fn read_user(&self) -> ReplOpts {
-        let mut input = String::new();
-        match io::stdin().read_line(&mut input) {
-            Ok(_line) => {
-                if input.trim() == "exit" {
-                    ReplOpts::Exit
-                } else {
-                    ReplOpts::None
-                }
-            }
-            Err(error) => panic!("{error}"),
-        }
-    }
-}
+use io_utils::repl_reader::ReplReader;
+use io_utils::repl_reader::ReplOpts;
 
 fn main() {
     let reader = ReplReader {};
