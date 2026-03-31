@@ -2,9 +2,9 @@
 
 ## Get Setup
 
-- [ ] Get Setup
+- [x] Get Setup
   - [x] minimal "hello-world"
-  - [ ] manage input and output
+  - [x] manage input and output
 - [ ] Manage I/O
   - [ ] allow input to be streamed
   - [ ] create a CLI menu system
