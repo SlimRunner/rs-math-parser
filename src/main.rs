@@ -4,7 +4,9 @@ use io_utils::repl_reader::ReplReader;
 use io_utils::repl_reader::ReplOpts;
 
 fn main() {
-    let reader = ReplReader {};
+    let reader = ReplReader {
+        prompt: String::from(">> "),
+    };
     loop {
         match reader.read_user() {
             ReplOpts::Exit => {
