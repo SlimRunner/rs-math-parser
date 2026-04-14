@@ -1,4 +1,5 @@
 pub mod io_utils;
+pub mod math;
 
 use io_utils::repl_reader::ReplReader;
 use io_utils::repl_reader::ReplOpts;
